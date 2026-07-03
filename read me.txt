@@ -1,0 +1,191 @@
+#  Financial Data Analysis & Forecasting Dashboard
+
+A comprehensive Financial Data Analysis project that combines **Python**, **SQL**, and **Power BI** to analyze historical financial data, identify business trends, and forecast future stock prices. This project demonstrates an end-to-end data analytics workflow, from data preprocessing and exploratory analysis to interactive dashboard development.
+
+---
+
+## 📌 Project Overview
+
+This project focuses on analyzing financial datasets to answer key business questions such as:
+
+- How has the company's stock price changed over time?
+- How does the stock perform compared to the market index?
+- Which business segment generates the highest revenue?
+- What are the quarterly revenue and net income trends?
+- What is the predicted stock price trend for the next 30 days?
+
+The project integrates data analysis, visualization, SQL querying, and time-series forecasting into one complete solution.
+
+---
+
+##  Objectives
+
+- Clean and preprocess financial datasets.
+- Perform Exploratory Data Analysis (EDA).
+- Analyze stock price and market performance.
+- Visualize key financial metrics using Power BI.
+- Forecast future stock prices using Holt-Winters Exponential Smoothing.
+- Build an interactive dashboard for financial analysis.
+
+---
+
+##  Tools & Technologies
+
+- **Python**
+  - Pandas
+  - NumPy
+  - Matplotlib
+  - Statsmodels
+- **SQL (MySQL Workbench)**
+- **Power BI**
+- **Jupyter Notebook**
+- **Git & GitHub**
+
+---
+
+##  Dataset
+
+The project uses the following datasets:
+
+- `stock_prices.csv`
+- `market_index.csv`
+- `quarterly_financials.csv`
+- `revenue_by_segment.csv`
+- `forecast.csv`
+
+---
+
+##  Project Workflow
+
+### 1. Data Cleaning
+- Removed missing values.
+- Checked duplicate records.
+- Converted data types.
+- Prepared datasets for analysis.
+
+### 2. Exploratory Data Analysis (EDA)
+- Stock price trend analysis
+- Market index analysis
+- Quarterly revenue analysis
+- Net income analysis
+- Revenue by business segment
+- Trading volume analysis
+
+### 3. Forecasting
+Implemented **Holt-Winters Exponential Smoothing** to forecast future stock prices.
+
+### 4. SQL Analysis
+Performed SQL queries for:
+
+- Total records
+- Average stock price
+- Highest stock price
+- Lowest stock price
+- Total trading volume
+- Total revenue
+- Highest revenue quarter
+- Revenue by segment
+- Net income analysis
+
+### 5. Power BI Dashboard
+Created an interactive dashboard featuring:
+
+- KPI Cards
+  - Latest Close Price
+  - Average Close Price
+  - Highest Close Price
+  - Total Revenue
+  - Net Income
+
+- Stock Price Trend
+- Stock vs Market Comparison
+- Quarterly Revenue
+- Net Income
+- Revenue by Segment
+- Monthly Trading Volume
+- 30-Day Stock Price Forecast
+
+Interactive slicers:
+- Year
+- Month
+- Quarter
+- Segment
+
+
+## 📁 Project Structure
+
+```
+Financial-Data-Analysis/
+│
+├── Data/
+│   ├── stock_prices.csv
+│   ├── market_index.csv
+│   ├── quarterly_financials.csv
+│   ├── revenue_by_segment.csv
+│   └── forecast.csv
+│
+├── Python/
+│   └── Financial_Analysis.ipynb
+│
+├── SQL/
+│   └── Queries.sql
+│
+├── PowerBI/
+│   └── Financial_Dashboard.pbix
+│
+├── Images/
+│   └── dashboard.png
+│
+└── README.md
+```
+
+---
+
+## 📌 Key Business Insights
+
+- Stock prices showed noticeable fluctuations across the selected period.
+- Quarterly revenue trends highlight periods of stronger financial performance.
+- Revenue contribution varies significantly across business segments.
+- Trading volume changes align with major stock price movements.
+- The forecast suggests the continuation of the recent stock price trend based on historical patterns.
+
+---
+
+## 🚀 Skills Demonstrated
+
+- Data Cleaning
+- Data Preprocessing
+- Exploratory Data Analysis (EDA)
+- Financial Data Analysis
+- Time Series Forecasting
+- SQL Querying
+- Dashboard Development
+- Data Visualization
+- Business Intelligence
+- DAX Measures
+- Power BI
+- Git & GitHub
+
+---
+
+## 📚 Learning Outcomes
+
+Through this project, I gained practical experience in:
+
+- Working with financial datasets
+- Building interactive dashboards in Power BI
+- Writing analytical SQL queries
+- Forecasting using statistical models
+- Presenting business insights through visualizations
+- Managing an end-to-end analytics project
+
+---
+
+## 👨‍💻 Author
+
+**Rudra Nagariya**
+
+- LinkedIn: https://www.linkedin.com/in/rudra-nagariya-21772a3b5/
+- GitHub: https://github.com/Rudra-Nagaria/Financial-Data-Analysis-Forecasting-Dashboard.git
+
+\\
